@@ -62,6 +62,16 @@ One click in the extension's popup (or no click at all, if you turn on auto-upda
      Needs a real AniList login and a live third-party site, so it must be recorded manually by the owner
      with a throwaway/demo AniList account. See docs/README_MAINTENANCE.md. -->
 
+### Inline sync banner on donghua sites (in progress)
+
+On the donghua streaming sites (DonghuaStream, AnimeXin and Lucifer Donghua) the extension also adds a banner right below the player's Prev / All Episodes / Next buttons.
+It shows the detected title and episode, and one click on **Save to AniList** (shown here in the German interface) updates your progress without opening the popup.
+
+<p align="center">
+  <img src="docs/assets/readme/inline-sync-banner.png" alt="AniList Tracker banner under the episode navigation on a donghua site, showing the title, episode 13 and a Save to AniList button" width="720">
+</p>
+<p align="center"><sub>This feature lives on branch <a href="https://github.com/AnuCod3/anilist-tracker/tree/feat/donghua-multi-season-support"><code>feat/donghua-multi-season-support</code></a> and is not in the store release yet.</sub></p>
+
 ### Supported sites
 
 | Type | Sites |
